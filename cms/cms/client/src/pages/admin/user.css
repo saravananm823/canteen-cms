@@ -1,0 +1,30 @@
+/* ENTRY ANIMATION (already used) */
+/* @keyframes cardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.card-animate {
+  animation: cardEnter 0.5s ease forwards;
+} */
+
+/* 🔥 ZOOM IN + ZOOM OUT ON HOVER */
+/* .card-hover {
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+  will-change: transform;
+} */
+
+/* .card-hover:hover {
+  transform: scale(1.08);
+  
+  box-shadow: 0 20px 45px rgba(249, 200, 70, 0.4);
+} */

@@ -1,0 +1,60 @@
+Database connected.
+Total Active Products: 11
+[62] idly
+   unit_id: 7 (number)
+   unit_ids: [7,8] (isArray: true)
+      item[0]: 7 (type: number)
+      item[1]: 8 (type: number)
+---
+[66] uvgyv
+   unit_id: 8 (number)
+   unit_ids: [8] (isArray: true)
+      item[0]: 8 (type: number)
+---
+[69] tea
+   unit_id: 7 (number)
+   unit_ids: [7] (isArray: true)
+      item[0]: 7 (type: number)
+---
+[70] tea
+   unit_id: 7 (number)
+   unit_ids: [7,8] (isArray: true)
+      item[0]: 7 (type: number)
+      item[1]: 8 (type: number)
+---
+[71] idkly
+   unit_id: 7 (number)
+   unit_ids: [7] (isArray: true)
+      item[0]: 7 (type: number)
+---
+[72] ghh
+   unit_id: 7 (number)
+   unit_ids: [7] (isArray: true)
+      item[0]: 7 (type: number)
+---
+[73] chapathi
+   unit_id: 7 (number)
+   unit_ids: [7] (isArray: true)
+      item[0]: 7 (type: number)
+---
+[74] f
+   unit_id: 7 (number)
+   unit_ids: [7,8] (isArray: true)
+      item[0]: 7 (type: number)
+      item[1]: 8 (type: number)
+---
+[75] Meals
+   unit_id: 7 (number)
+   unit_ids: [7] (isArray: true)
+      item[0]: 7 (type: number)
+---
+[76] potato
+   unit_id: 7 (number)
+   unit_ids: [7] (isArray: true)
+      item[0]: 7 (type: number)
+---
+[77] ck
+   unit_id: 7 (number)
+   unit_ids: [7] (isArray: true)
+      item[0]: 7 (type: number)
+---
